@@ -1,0 +1,1 @@
+Upload all files to the root of a GitHub Pages repository. Open the hosted URL once online to cache the site. Music requires a tap. Export progress before changing origin or clearing data. FS2 is manually configurable. Book tiles are stylized title cards, not official covers.
